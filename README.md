@@ -4,6 +4,8 @@ Predicting the median house price of California census districts from location, 
 
 **[Read the full report](https://ryanosborn001.github.io/california-house-price-prediction/)** · **Tools:** R, tidymodels, caret, XGBoost, keras3 (TensorFlow), FNN, Quarto
 
+![Out-of-sample results for every model](docs/img/model_comparison.png)
+
 ## Results
 
 Out-of-sample figures are from 5-fold cross-validation (linear models and best model) or an 80/20 split (baseline neural networks), on 15,480 training districts. Prices are in US dollars.
@@ -55,7 +57,7 @@ install.packages(c("keras3", "tidyverse", "GGally", "caret", "xgboost", "parsnip
 quarto render house_price_prediction.qmd
 ```
 
-The full render takes about 5 minutes on a laptop and writes `submission.csv` with predictions for the 5,160 test districts. The earlier six-model stacking experiment is kept in the report for reference but is not run by default (`eval: false`); the blend above is the final model.
+The full render takes about 5 minutes on a laptop and writes `submission.csv` with predictions for the 5,160 test districts.
 
 ## Notes
 
