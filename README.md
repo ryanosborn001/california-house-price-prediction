@@ -4,6 +4,8 @@ Predicting the median house price of California census districts from location, 
 
 **[Read the full report](https://ryanosborn001.github.io/california-house-price-prediction/)** · **Tools:** R, tidymodels, caret, XGBoost, keras3 (TensorFlow), FNN, Quarto
 
+**Built:** September 2026 · Statistical Machine Learning, Monash University
+
 ![Out-of-sample results for every model](docs/img/model_comparison.png)
 
 ## Results
@@ -43,6 +45,20 @@ house_price_prediction.qmd   the full analysis (Quarto, R)
 data/                        x_train_houses.csv, y_train_houses.csv, x_test_houses.csv
 docs/index.html              rendered report (served by GitHub Pages)
 ```
+
+## Why I built this
+
+This was a Kaggle-style competition in my Statistical Machine Learning unit at
+Monash. I wanted to see how far careful feature engineering could push a
+well-known dataset, rather than just reaching for bigger models. The biggest gain
+came from using neighbouring districts' prices, and the hardest part was building
+those features without leaking the answer into the cross-validation.
+
+## What I'd do next
+
+Tune the hyperparameters properly (they were set by hand), swap the approximate
+coastline for real geographic data, and test whether the neighbour-price approach
+holds up on current Melbourne property data.
 
 ## Run it
 
