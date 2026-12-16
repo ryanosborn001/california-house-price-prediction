@@ -1,0 +1,13 @@
+.Rproj.user/
+.Rhistory
+.RData
+.quarto/
+*_files/
+/*.html
+.DS_Store
+# outputs and caches
+submission.csv
+*.rds
+models/
+# large data (not redistributed)
+data/*.RData
